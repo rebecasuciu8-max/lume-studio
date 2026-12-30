@@ -1,0 +1,20 @@
+LUME STUDIO — VERSIUNEA 5
+
+Modificari:
+1. Pagina Home are acum un fundal animat discret cu fotografii reale din portofoliul Rebecai.
+   Fotografiile se deplaseaza lent in coloane verticale, alb-negru si cu opacitate redusa.
+   Nu sunt folosite imagini externe sau stock.
+2. Cele doua fotografii auto de pe pagina Home pastreaza proportiile si formatul original.
+   Nu sunt decupate, intinse sau fortate intr-un raport fix.
+3. Galeriile individuale au layout tip masonry pe doua coloane (o coloana pe telefon).
+   Fiecare fotografie isi pastreaza proportiile originale, fara crop.
+4. Efectul alb-negru/color la hover/click este pastrat.
+
+Actualizare:
+- Opreste serverul cu Ctrl+C.
+- Descarca si dezarhiveaza LUME-STUDIO-v5.zip intr-un folder nou.
+- Deschide folderul in VS Code.
+- Ruleaza: npm.cmd install
+- Ruleaza: npm.cmd run dev
+
+Fotografiile din fundal si portofolii sunt cele originale furnizate de Rebeca.

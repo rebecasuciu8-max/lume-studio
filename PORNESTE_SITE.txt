@@ -1,0 +1,18 @@
+LUMÉ STUDIO — CUM PORNEȘTI SITE-UL (Windows)
+
+1. Dezarhivează arhiva ZIP (click dreapta → Extract All).
+2. Deschide VS Code → File → Open Folder și selectează folderul LUME-STUDIO.
+3. Deschide Terminal → New Terminal.
+4. Pentru prima pornire, rulează:
+   npm.cmd install
+5. După instalare, pornește site-ul:
+   npm.cmd run dev
+6. Deschide adresa locală afișată în terminal, de regulă http://localhost:5173/ .
+
+Lasă terminalul pornit cât timp folosești site-ul. Nu deschide index.html prin dublu-click.
+
+IMPORTANT: Portofoliul include exclusiv fotografiile originale trimise de Rebeca. Alte categorii sunt pregătite ca servicii, dar galeriile lor rămân goale până când sunt furnizate fotografiile proprii.
+
+Când vrei să adaugi fotografii noi:
+- pune imaginile originale în src/assets/photos/
+- importă-le și adaugă-le în src/data/photos.js

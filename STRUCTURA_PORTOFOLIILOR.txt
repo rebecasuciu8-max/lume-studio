@@ -1,0 +1,29 @@
+LUME STUDIO — STRUCTURA PORTOFOLIILOR
+
+Pagina Portfolio prezinta colectiile separat.
+Fiecare card deschide propriul portofoliu:
+- Weddings: /portfolio/weddings
+- Baptisms: /portfolio/baptisms
+- Birthdays & Milestones: /portfolio/birthdays
+- Individual Sessions: /portfolio/individual-sessions
+- Events: /portfolio/events
+- Car Photography: /portfolio/car-photography
+
+Momentan sunt adaugate doar cele 4 fotografii trimise pentru Car Photography.
+Celelalte galerii afiseaza un mesaj ca sunt in pregatire pana cand Rebeca trimite fotografiile ei.
+Nu sunt folosite fotografii stock sau imagini de la alti fotografi.
+
+Fotografiile din galerii isi pastreaza proportiile originale (fara crop).
+Sunt alb-negru implicit si revin la culoare la hover sau click/tap.
+Semnatura grafica trimisa de Rebeca este inclusa in alb, cu fundal transparent:
+public/images/rebeca-signature-white.png
+
+Dupa dezarhivare, deschide folderul in VS Code:
+npm.cmd install
+npm.cmd run dev
+
+
+ACTUALIZARE 30 DECEMBRIE 2026 — WEDDINGS
+Au fost adaugate 8 fotografii originale trimise de Rebeca in categoria Weddings / Civil Ceremony & Reception.
+Fisiere: LSA_7076.webp, LSA_7929.webp, LSA_7987.webp, LSA_7993.webp, LSA_8281.webp, LSA_8270.webp, LSA_0144.webp, LSA_0976.webp.
+Imaginile sunt pastrate in formatul WebP original si importate direct in galerie; CSS aplica alb-negru si revenirea la culoare la interactiune.

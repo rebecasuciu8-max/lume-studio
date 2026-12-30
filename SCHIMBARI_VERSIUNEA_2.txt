@@ -1,0 +1,23 @@
+LUMÉ STUDIO — CE S-A MODIFICAT ÎN ACEASTĂ VERSIUNE
+
+1. Pagina HOME prezintă studioul ca serviciu foto general, nu ca site dedicat mașinilor.
+2. Categoriile prezentate sunt: Weddings, Baptisms, Birthdays & milestones, Individual sessions, Events și Car photography.
+3. Fotografia auto este o categorie separată. Sunt menționate ședințele auto individuale, car meet-urile și rolul de Official Photographer of Oradea Cars Vibes.
+4. Galeria folosește doar cele patru fotografii originale trimise de Szabo Rebeca. Nu sunt fotografii stock sau imagini preluate de la alți fotografi.
+5. Fotografiile sunt importate din src/assets/photos pentru ca Vite să le includă corect în aplicație.
+6. Fotografiile apar alb-negru inițial și devin color la hover, focus sau click/tap.
+7. Am eliminat titlurile și descrierile vizibile de sub fotografii.
+8. În pagina Contact și în subsolul site-ului apar Szabo Rebeca, 0773324312, rebecasuciu8@gmail.com și Instagram @rebecaszabo.ph.
+9. Categoriile Wedding, Baptism, Birthdays, Individual Sessions și Events sunt pregătite, dar galeriile lor rămân goale până când sunt trimise fotografiile originale ale fotografei.
+
+PENTRU A DESCHIDE ACEASTĂ VERSIUNE:
+- Dezarhivează ZIP-ul într-un folder nou.
+- Deschide folderul LUME-STUDIO în VS Code.
+- Terminal → New Terminal.
+- Rulează: npm.cmd install
+- Apoi: npm.cmd run dev
+- Deschide adresa locală afișată în terminal.
+
+NOTĂ: În mediul de lucru nu am putut finaliza npm install din cauza unei probleme de conexiune la registrul npm (EAI_AGAIN). Prin urmare, build-ul nu a putut fi verificat aici. Codul și structura arhivei au fost actualizate, dar verificarea finală de compilare se face la prima instalare pe calculatorul local.
+
+ETAPA FINALĂ RĂMASĂ: configuratorul de preț pentru serviciile foto.

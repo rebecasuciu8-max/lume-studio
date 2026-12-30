@@ -1,0 +1,5 @@
+LUME STUDIO — RETUS FINAL FUNDAL HOME
+
+Fotografiile care ruleaza in fundalul hero de pe Home sunt acum color.
+Opacitatea ramane redusa (28% desktop, 24% mobil), iar overlay-ul intunecat pastreaza contrastul textului.
+Nu s-au modificat fotografiile originale, galeriile sau restul designului.

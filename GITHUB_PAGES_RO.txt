@@ -1,0 +1,47 @@
+PUBLICARE LUME STUDIO PE GITHUB PAGES
+
+Pregatire deja facuta in aceasta arhiva:
+- vite.config.js seteaza base la /lume-studio/
+- .github/workflows/deploy.yml construieste proiectul si publica folderul dist
+- .gitignore exclude node_modules si dist
+
+PASUL 1 — Creeaza repository nou
+1. Intra pe https://github.com/new
+2. Repository name: lume-studio
+3. Description: LUMÉ STUDIO — Photography by Szabo Rebeca
+4. Alege Public (necesar pentru GitHub Free Pages).
+5. Nu bifa Add a README, .gitignore sau license (proiectul are deja fisiere).
+6. Click Create repository.
+
+PASUL 2 — Deschide proiectul local
+1. Descarca si dezarhiveaza arhiva.
+2. In VS Code: File > Open Folder > LUME-STUDIO
+3. Terminal > New Terminal.
+4. Ruleaza npm.cmd install (daca nu ai facut deja) si npm.cmd run build.
+
+PASUL 3 — Leaga folderul de repository
+Ruleaza comenzile de mai jos, in ordinea aceasta, in terminalul VS Code:
+
+git init
+git add .
+git commit -m "Initial LUME STUDIO website"
+git branch -M main
+git remote add origin https://github.com/USERNAME/lume-studio.git
+git push -u origin main
+
+In comanda remote, inlocuieste USERNAME cu username-ul tau real de GitHub.
+Daca git cere autentificare, urmeaza fereastra de browser deschisa de Git Credential Manager.
+Nu trimite parola sau tokenul nimanui.
+
+PASUL 4 — Activeaza GitHub Pages
+1. In repository, deschide Settings > Pages.
+2. La Build and deployment > Source, selecteaza GitHub Actions.
+3. Asteapta ca workflow-ul Deploy LUME STUDIO to GitHub Pages din tab-ul Actions sa termine cu bifa verde.
+
+ADRESA FINALA va fi:
+https://USERNAME.github.io/lume-studio/
+Poate dura cateva minute pana devine disponibila dupa prima publicare.
+
+NOTE IMPORTANTE
+- Repository-ul si site-ul publicat sunt vizibile public. Nu incarca parole, documente private sau alte date sensibile.
+- GitHub Pages este destinat in principal prezentarii proiectelor. Termenii GitHub nu permit folosirea lui ca hosting gratuit pentru un site operat in principal ca afacere online sau pentru tranzactii comerciale. Pentru promovare profesionala si atragere de clienti pe termen lung, alege ulterior Netlify/Cloudflare Pages sau un hosting potrivit.

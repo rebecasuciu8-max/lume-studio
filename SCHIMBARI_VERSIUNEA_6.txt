@@ -1,0 +1,18 @@
+LUME STUDIO — VERSIUNEA 6
+
+Adaugare fotografie auto:
+- Fisier: src/assets/photos/LSA_3347.webp
+- Imagine originala copiata fara recomprimare sau redimensionare.
+- Dimensiune originala: 2048 x 1365 pixeli.
+- Categoria: Car Photography / Car Meets.
+- Afisata ca a treia fotografie in sectiunea Automotive Photography de pe Home.
+- Apare si in portofoliul separat Car Photography.
+- Preview-ul Home foloseste trei coloane desktop si doua coloane pe mobil.
+- Proportiile originale ale fotografiei sunt pastrate; fara crop sau stretch.
+
+Pentru actualizare:
+1. Opreste serverul cu Ctrl+C.
+2. Descarca si dezarhiveaza LUME-STUDIO-v6.zip.
+3. Deschide folderul nou in VS Code.
+4. Ruleaza npm.cmd install (doar daca folderul nou nu are dependintele).
+5. Ruleaza npm.cmd run dev.
